@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ASP.NET Core web api", "ASP.NET Core web api.csproj", "{2FB67380-36C2-4382-8AE5-C0F76AAA469C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2FB67380-36C2-4382-8AE5-C0F76AAA469C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2FB67380-36C2-4382-8AE5-C0F76AAA469C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2FB67380-36C2-4382-8AE5-C0F76AAA469C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2FB67380-36C2-4382-8AE5-C0F76AAA469C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D9A68A32-B1C5-4077-9B9C-3F741DA8F992}
+	EndGlobalSection
+EndGlobal
